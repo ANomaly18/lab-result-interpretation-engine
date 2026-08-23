@@ -1,0 +1,1040 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-08-24",
+  "generator": "OpenAI built-in image generation",
+  "promptProfile": "recommendation",
+  "background": "plain-white",
+  "license": "MIT; see ../../LICENSE and ../../ASSET_PROVENANCE.md",
+  "assets": [
+    {
+      "id": "REC-001",
+      "objectId": "food.avocado",
+      "path": "assets/recommendations/avocado.webp",
+      "nameId": "Alpukat",
+      "nameEn": "Avocado",
+      "descriptionId": "Ilustrasi studio Alpukat yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Avocado, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.avocado.alt"
+    },
+    {
+      "id": "REC-002",
+      "objectId": "food.beans",
+      "path": "assets/recommendations/beans.webp",
+      "nameId": "Kacang-kacangan",
+      "nameEn": "Beans and legumes",
+      "descriptionId": "Ilustrasi studio Kacang-kacangan yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Beans and legumes, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.beans.alt"
+    },
+    {
+      "id": "REC-003",
+      "objectId": "drink.beer",
+      "path": "assets/recommendations/beer.webp",
+      "nameId": "Bir/minuman beralkohol",
+      "nameEn": "Beer/alcohol",
+      "descriptionId": "Ilustrasi studio Bir/minuman beralkohol yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Beer/alcohol, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.beer.alt"
+    },
+    {
+      "id": "REC-004",
+      "objectId": "food.brown-rice",
+      "path": "assets/recommendations/brown-rice.webp",
+      "nameId": "Nasi merah",
+      "nameEn": "Brown rice",
+      "descriptionId": "Ilustrasi studio Nasi merah yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Brown rice, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.brownRice.alt"
+    },
+    {
+      "id": "REC-005",
+      "objectId": "food.butter",
+      "path": "assets/recommendations/butter.webp",
+      "nameId": "Mentega",
+      "nameEn": "Butter",
+      "descriptionId": "Ilustrasi studio Mentega yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Butter, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.butter.alt"
+    },
+    {
+      "id": "REC-006",
+      "objectId": "food.chicken",
+      "path": "assets/recommendations/chicken.webp",
+      "nameId": "Ayam tanpa kulit",
+      "nameEn": "Skinless chicken",
+      "descriptionId": "Ilustrasi studio Ayam tanpa kulit yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Skinless chicken, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.chicken.alt"
+    },
+    {
+      "id": "REC-007",
+      "objectId": "food.chocolate-peanut-butter",
+      "path": "assets/recommendations/chocolate-peanut-butter.webp",
+      "nameId": "Cokelat atau selai kacang",
+      "nameEn": "Chocolate or peanut butter",
+      "descriptionId": "Ilustrasi studio Cokelat atau selai kacang yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Chocolate or peanut butter, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.chocolatePeanutButter.alt"
+    },
+    {
+      "id": "REC-008",
+      "objectId": "food.coconut-milk",
+      "path": "assets/recommendations/coconut-milk.webp",
+      "nameId": "Santan kental",
+      "nameEn": "Thick coconut milk",
+      "descriptionId": "Ilustrasi studio Santan kental yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Thick coconut milk, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.coconutMilk.alt"
+    },
+    {
+      "id": "REC-009",
+      "objectId": "product.detox",
+      "path": "assets/recommendations/detox-product.webp",
+      "nameId": "Produk detoks",
+      "nameEn": "Detox product",
+      "descriptionId": "Ilustrasi studio Produk detoks yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Detox product, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.detox.alt"
+    },
+    {
+      "id": "REC-010",
+      "objectId": "food.egg",
+      "path": "assets/recommendations/egg.webp",
+      "nameId": "Telur",
+      "nameEn": "Egg",
+      "descriptionId": "Ilustrasi studio Telur yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Egg, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.egg.alt"
+    },
+    {
+      "id": "REC-011",
+      "objectId": "food.fish",
+      "path": "assets/recommendations/fish.webp",
+      "nameId": "Ikan",
+      "nameEn": "Fish",
+      "descriptionId": "Ilustrasi studio Ikan yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Fish, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.fish.alt"
+    },
+    {
+      "id": "REC-012",
+      "objectId": "food.fried-food",
+      "path": "assets/recommendations/fried-food.webp",
+      "nameId": "Gorengan",
+      "nameEn": "Fried food",
+      "descriptionId": "Ilustrasi studio Gorengan yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Fried food, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.friedFood.alt"
+    },
+    {
+      "id": "REC-013",
+      "objectId": "safety.glucose-gel",
+      "path": "assets/recommendations/glucose-gel.webp",
+      "nameId": "Gel glukosa",
+      "nameEn": "Glucose gel",
+      "descriptionId": "Ilustrasi studio Gel glukosa yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Glucose gel, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.glucoseGel.alt"
+    },
+    {
+      "id": "REC-014",
+      "objectId": "safety.glucose-tablets",
+      "path": "assets/recommendations/glucose-tablets.webp",
+      "nameId": "Tablet glukosa",
+      "nameEn": "Glucose tablets",
+      "descriptionId": "Ilustrasi studio Tablet glukosa yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Glucose tablets, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.glucoseTablets.alt"
+    },
+    {
+      "id": "REC-015",
+      "objectId": "food.guava",
+      "path": "assets/recommendations/guava.webp",
+      "nameId": "Jambu biji",
+      "nameEn": "Guava",
+      "descriptionId": "Ilustrasi studio Jambu biji yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Guava, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.guava.alt"
+    },
+    {
+      "id": "REC-016",
+      "objectId": "food.instant-noodles",
+      "path": "assets/recommendations/instant-noodles.webp",
+      "nameId": "Mi instan",
+      "nameEn": "Instant noodles",
+      "descriptionId": "Ilustrasi studio Mi instan yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Instant noodles, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.instantNoodles.alt"
+    },
+    {
+      "id": "REC-017",
+      "objectId": "product.iron-supplement",
+      "path": "assets/recommendations/iron-supplement.webp",
+      "nameId": "Suplemen zat besi",
+      "nameEn": "Iron supplement",
+      "descriptionId": "Ilustrasi studio Suplemen zat besi yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Iron supplement, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.ironSupplement.alt"
+    },
+    {
+      "id": "REC-018",
+      "objectId": "food.lean-beef",
+      "path": "assets/recommendations/lean-beef.webp",
+      "nameId": "Daging sapi tanpa banyak lemak",
+      "nameEn": "Lean beef",
+      "descriptionId": "Ilustrasi studio Daging sapi tanpa banyak lemak yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Lean beef, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.leanBeef.alt"
+    },
+    {
+      "id": "REC-019",
+      "objectId": "drink.lowfat-milk",
+      "path": "assets/recommendations/lowfat-milk.webp",
+      "nameId": "Susu rendah lemak",
+      "nameEn": "Low-fat milk",
+      "descriptionId": "Ilustrasi studio Susu rendah lemak yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Low-fat milk, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.lowfatMilk.alt"
+    },
+    {
+      "id": "REC-020",
+      "objectId": "food.nuts",
+      "path": "assets/recommendations/nuts.webp",
+      "nameId": "Kacang dan biji",
+      "nameEn": "Nuts and seeds",
+      "descriptionId": "Ilustrasi studio Kacang dan biji yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Nuts and seeds, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.nuts.alt"
+    },
+    {
+      "id": "REC-021",
+      "objectId": "food.oats",
+      "path": "assets/recommendations/oats.webp",
+      "nameId": "Oat",
+      "nameEn": "Oats",
+      "descriptionId": "Ilustrasi studio Oat yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Oats, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.oats.alt"
+    },
+    {
+      "id": "REC-022",
+      "objectId": "food.offal",
+      "path": "assets/recommendations/offal.webp",
+      "nameId": "Jeroan",
+      "nameEn": "Organ meats",
+      "descriptionId": "Ilustrasi studio Jeroan yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Organ meats, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.offal.alt"
+    },
+    {
+      "id": "REC-023",
+      "objectId": "food.orange",
+      "path": "assets/recommendations/orange.webp",
+      "nameId": "Jeruk",
+      "nameEn": "Orange",
+      "descriptionId": "Ilustrasi studio Jeruk yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Orange, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.orange.alt"
+    },
+    {
+      "id": "REC-024",
+      "objectId": "food.papaya",
+      "path": "assets/recommendations/papaya.webp",
+      "nameId": "Pepaya",
+      "nameEn": "Papaya",
+      "descriptionId": "Ilustrasi studio Pepaya yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Papaya, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.papaya.alt"
+    },
+    {
+      "id": "REC-025",
+      "objectId": "product.potassium-salt",
+      "path": "assets/recommendations/potassium-salt.webp",
+      "nameId": "Garam pengganti tinggi kalium",
+      "nameEn": "Potassium-based salt substitute",
+      "descriptionId": "Ilustrasi studio Garam pengganti tinggi kalium yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Potassium-based salt substitute, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.potassiumSalt.alt"
+    },
+    {
+      "id": "REC-026",
+      "objectId": "food.salted-fish",
+      "path": "assets/recommendations/salted-fish.webp",
+      "nameId": "Ikan asin",
+      "nameEn": "Salted fish",
+      "descriptionId": "Ilustrasi studio Ikan asin yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Salted fish, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.saltedFish.alt"
+    },
+    {
+      "id": "REC-027",
+      "objectId": "food.sausage",
+      "path": "assets/recommendations/sausage.webp",
+      "nameId": "Sosis",
+      "nameEn": "Sausage",
+      "descriptionId": "Ilustrasi studio Sosis yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Sausage, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.sausage.alt"
+    },
+    {
+      "id": "REC-028",
+      "objectId": "product.slimming-pills",
+      "path": "assets/recommendations/slimming-pills.webp",
+      "nameId": "Pil pelangsing",
+      "nameEn": "Slimming pills",
+      "descriptionId": "Ilustrasi studio Pil pelangsing yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Slimming pills, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.slimmingPills.alt"
+    },
+    {
+      "id": "REC-029",
+      "objectId": "drink.soda",
+      "path": "assets/recommendations/soda.webp",
+      "nameId": "Soda biasa",
+      "nameEn": "Regular soda",
+      "descriptionId": "Ilustrasi studio Soda biasa yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Regular soda, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.soda.alt"
+    },
+    {
+      "id": "REC-030",
+      "objectId": "safety.sugar-honey",
+      "path": "assets/recommendations/sugar-honey.webp",
+      "nameId": "Gula atau madu",
+      "nameEn": "Sugar or honey",
+      "descriptionId": "Ilustrasi studio Gula atau madu yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Sugar or honey, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.sugarHoney.alt"
+    },
+    {
+      "id": "REC-031",
+      "objectId": "drink.sweet-tea",
+      "path": "assets/recommendations/sweet-tea.webp",
+      "nameId": "Teh manis",
+      "nameEn": "Sweet tea",
+      "descriptionId": "Ilustrasi studio Teh manis yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Sweet tea, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.sweetTea.alt"
+    },
+    {
+      "id": "REC-032",
+      "objectId": "food.tempe",
+      "path": "assets/recommendations/tempe.webp",
+      "nameId": "Tempe",
+      "nameEn": "Tempeh",
+      "descriptionId": "Ilustrasi studio Tempe yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Tempeh, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.tempe.alt"
+    },
+    {
+      "id": "REC-033",
+      "objectId": "food.tofu",
+      "path": "assets/recommendations/tofu.webp",
+      "nameId": "Tahu",
+      "nameEn": "Tofu",
+      "descriptionId": "Ilustrasi studio Tahu yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Tofu, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.tofu.alt"
+    },
+    {
+      "id": "REC-034",
+      "objectId": "food.tomato",
+      "path": "assets/recommendations/tomato.webp",
+      "nameId": "Tomat",
+      "nameEn": "Tomato",
+      "descriptionId": "Ilustrasi studio Tomat yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Tomato, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.tomato.alt"
+    },
+    {
+      "id": "REC-035",
+      "objectId": "food.vegetables",
+      "path": "assets/recommendations/vegetables.webp",
+      "nameId": "Sayuran beragam",
+      "nameEn": "A variety of vegetables",
+      "descriptionId": "Ilustrasi studio Sayuran beragam yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of A variety of vegetables, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.vegetables.alt"
+    },
+    {
+      "id": "REC-036",
+      "objectId": "drink.water",
+      "path": "assets/recommendations/water.webp",
+      "nameId": "Air putih",
+      "nameEn": "Water",
+      "descriptionId": "Ilustrasi studio Air putih yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Water, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.water.alt"
+    },
+    {
+      "id": "REC-037",
+      "objectId": "food.yogurt",
+      "path": "assets/recommendations/yogurt.webp",
+      "nameId": "Yoghurt rendah lemak",
+      "nameEn": "Low-fat yogurt",
+      "descriptionId": "Ilustrasi studio Yoghurt rendah lemak yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Low-fat yogurt, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.yogurt.alt"
+    },
+    {
+      "id": "REC-038",
+      "objectId": "food.broccoli",
+      "path": "assets/recommendations/broccoli.webp",
+      "nameId": "Brokoli",
+      "nameEn": "Broccoli",
+      "descriptionId": "Ilustrasi studio Brokoli yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Broccoli, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.broccoli.alt"
+    },
+    {
+      "id": "REC-039",
+      "objectId": "food.spinach",
+      "path": "assets/recommendations/spinach.webp",
+      "nameId": "Bayam",
+      "nameEn": "Spinach",
+      "descriptionId": "Ilustrasi studio Bayam yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Spinach, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.spinach.alt"
+    },
+    {
+      "id": "REC-040",
+      "objectId": "food.carrot",
+      "path": "assets/recommendations/carrot.webp",
+      "nameId": "Wortel",
+      "nameEn": "Carrot",
+      "descriptionId": "Ilustrasi studio Wortel yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Carrot, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.carrot.alt"
+    },
+    {
+      "id": "REC-041",
+      "objectId": "food.cucumber",
+      "path": "assets/recommendations/cucumber.webp",
+      "nameId": "Mentimun",
+      "nameEn": "Cucumber",
+      "descriptionId": "Ilustrasi studio Mentimun yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Cucumber, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.cucumber.alt"
+    },
+    {
+      "id": "REC-042",
+      "objectId": "food.cauliflower",
+      "path": "assets/recommendations/cauliflower.webp",
+      "nameId": "Kembang kol",
+      "nameEn": "Cauliflower",
+      "descriptionId": "Ilustrasi studio Kembang kol yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Cauliflower, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.cauliflower.alt"
+    },
+    {
+      "id": "REC-043",
+      "objectId": "food.pumpkin",
+      "path": "assets/recommendations/pumpkin.webp",
+      "nameId": "Labu kuning",
+      "nameEn": "Pumpkin",
+      "descriptionId": "Ilustrasi studio Labu kuning yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Pumpkin, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.pumpkin.alt"
+    },
+    {
+      "id": "REC-044",
+      "objectId": "food.sweet-potato",
+      "path": "assets/recommendations/sweet-potato.webp",
+      "nameId": "Ubi jalar",
+      "nameEn": "Sweet potato",
+      "descriptionId": "Ilustrasi studio Ubi jalar yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Sweet potato, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.sweetPotato.alt"
+    },
+    {
+      "id": "REC-045",
+      "objectId": "food.corn",
+      "path": "assets/recommendations/corn.webp",
+      "nameId": "Jagung",
+      "nameEn": "Corn",
+      "descriptionId": "Ilustrasi studio Jagung yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Corn, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.corn.alt"
+    },
+    {
+      "id": "REC-046",
+      "objectId": "food.lentils",
+      "path": "assets/recommendations/lentils.webp",
+      "nameId": "Lentil",
+      "nameEn": "Lentils",
+      "descriptionId": "Ilustrasi studio Lentil yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Lentils, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.lentils.alt"
+    },
+    {
+      "id": "REC-047",
+      "objectId": "food.chickpeas",
+      "path": "assets/recommendations/chickpeas.webp",
+      "nameId": "Kacang arab",
+      "nameEn": "Chickpeas",
+      "descriptionId": "Ilustrasi studio Kacang arab yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Chickpeas, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.chickpeas.alt"
+    },
+    {
+      "id": "REC-048",
+      "objectId": "food.kidney-beans",
+      "path": "assets/recommendations/kidney-beans.webp",
+      "nameId": "Kacang merah",
+      "nameEn": "Kidney beans",
+      "descriptionId": "Ilustrasi studio Kacang merah yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Kidney beans, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.kidneyBeans.alt"
+    },
+    {
+      "id": "REC-049",
+      "objectId": "food.edamame",
+      "path": "assets/recommendations/edamame.webp",
+      "nameId": "Edamame",
+      "nameEn": "Edamame",
+      "descriptionId": "Ilustrasi studio Edamame yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Edamame, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.edamame.alt"
+    },
+    {
+      "id": "REC-050",
+      "objectId": "food.peas",
+      "path": "assets/recommendations/peas.webp",
+      "nameId": "Kacang polong",
+      "nameEn": "Green peas",
+      "descriptionId": "Ilustrasi studio Kacang polong yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Green peas, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.peas.alt"
+    },
+    {
+      "id": "REC-051",
+      "objectId": "food.whole-wheat-bread",
+      "path": "assets/recommendations/whole-wheat-bread.webp",
+      "nameId": "Roti gandum utuh",
+      "nameEn": "Whole-wheat bread",
+      "descriptionId": "Ilustrasi studio Roti gandum utuh yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Whole-wheat bread, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.wholeWheatBread.alt"
+    },
+    {
+      "id": "REC-052",
+      "objectId": "food.barley",
+      "path": "assets/recommendations/barley.webp",
+      "nameId": "Jelai",
+      "nameEn": "Barley",
+      "descriptionId": "Ilustrasi studio Jelai yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Barley, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.barley.alt"
+    },
+    {
+      "id": "REC-053",
+      "objectId": "food.apple",
+      "path": "assets/recommendations/apple.webp",
+      "nameId": "Apel",
+      "nameEn": "Apple",
+      "descriptionId": "Ilustrasi studio Apel yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Apple, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.apple.alt"
+    },
+    {
+      "id": "REC-054",
+      "objectId": "food.pear",
+      "path": "assets/recommendations/pear.webp",
+      "nameId": "Pir",
+      "nameEn": "Pear",
+      "descriptionId": "Ilustrasi studio Pir yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Pear, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.pear.alt"
+    },
+    {
+      "id": "REC-055",
+      "objectId": "food.banana",
+      "path": "assets/recommendations/banana.webp",
+      "nameId": "Pisang",
+      "nameEn": "Banana",
+      "descriptionId": "Ilustrasi studio Pisang yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Banana, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.banana.alt"
+    },
+    {
+      "id": "REC-056",
+      "objectId": "food.melon",
+      "path": "assets/recommendations/melon.webp",
+      "nameId": "Melon",
+      "nameEn": "Melon",
+      "descriptionId": "Ilustrasi studio Melon yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Melon, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.melon.alt"
+    },
+    {
+      "id": "REC-057",
+      "objectId": "food.cherries",
+      "path": "assets/recommendations/cherries.webp",
+      "nameId": "Ceri",
+      "nameEn": "Cherries",
+      "descriptionId": "Ilustrasi studio Ceri yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Cherries, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.cherries.alt"
+    },
+    {
+      "id": "REC-058",
+      "objectId": "food.kiwi",
+      "path": "assets/recommendations/kiwi.webp",
+      "nameId": "Kiwi",
+      "nameEn": "Kiwi",
+      "descriptionId": "Ilustrasi studio Kiwi yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Kiwi, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.kiwi.alt"
+    },
+    {
+      "id": "REC-059",
+      "objectId": "food.strawberries",
+      "path": "assets/recommendations/strawberries.webp",
+      "nameId": "Stroberi",
+      "nameEn": "Strawberries",
+      "descriptionId": "Ilustrasi studio Stroberi yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Strawberries, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.strawberries.alt"
+    },
+    {
+      "id": "REC-060",
+      "objectId": "food.salmon",
+      "path": "assets/recommendations/salmon.webp",
+      "nameId": "Ikan salmon",
+      "nameEn": "Salmon",
+      "descriptionId": "Ilustrasi studio Ikan salmon yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Salmon, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.salmon.alt"
+    },
+    {
+      "id": "REC-061",
+      "objectId": "food.walnuts",
+      "path": "assets/recommendations/walnuts.webp",
+      "nameId": "Kenari",
+      "nameEn": "Walnuts",
+      "descriptionId": "Ilustrasi studio Kenari yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Walnuts, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.walnuts.alt"
+    },
+    {
+      "id": "REC-062",
+      "objectId": "food.pumpkin-seeds",
+      "path": "assets/recommendations/pumpkin-seeds.webp",
+      "nameId": "Biji labu",
+      "nameEn": "Pumpkin seeds",
+      "descriptionId": "Ilustrasi studio Biji labu yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Pumpkin seeds, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.pumpkinSeeds.alt"
+    },
+    {
+      "id": "REC-063",
+      "objectId": "food.chia-seeds",
+      "path": "assets/recommendations/chia-seeds.webp",
+      "nameId": "Biji chia",
+      "nameEn": "Chia seeds",
+      "descriptionId": "Ilustrasi studio Biji chia yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Chia seeds, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.chiaSeeds.alt"
+    },
+    {
+      "id": "REC-064",
+      "objectId": "food.flaxseed",
+      "path": "assets/recommendations/flaxseed.webp",
+      "nameId": "Biji rami",
+      "nameEn": "Flaxseed",
+      "descriptionId": "Ilustrasi studio Biji rami yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Flaxseed, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.flaxseed.alt"
+    },
+    {
+      "id": "REC-065",
+      "objectId": "food.olive-oil",
+      "path": "assets/recommendations/olive-oil.webp",
+      "nameId": "Minyak zaitun",
+      "nameEn": "Olive oil",
+      "descriptionId": "Ilustrasi studio Minyak zaitun yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Olive oil, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.oliveOil.alt"
+    },
+    {
+      "id": "REC-066",
+      "objectId": "food.canola-oil",
+      "path": "assets/recommendations/canola-oil.webp",
+      "nameId": "Minyak kanola",
+      "nameEn": "Canola oil",
+      "descriptionId": "Ilustrasi studio Minyak kanola yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Canola oil, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.canolaOil.alt"
+    },
+    {
+      "id": "REC-067",
+      "objectId": "drink.unsweetened-soy-milk",
+      "path": "assets/recommendations/unsweetened-soy-milk.webp",
+      "nameId": "Susu kedelai tanpa gula",
+      "nameEn": "Unsweetened soy milk",
+      "descriptionId": "Ilustrasi studio Susu kedelai tanpa gula yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Unsweetened soy milk, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.unsweetenedSoyMilk.alt"
+    },
+    {
+      "id": "REC-068",
+      "objectId": "food.iron-fortified-cereal",
+      "path": "assets/recommendations/iron-fortified-cereal.webp",
+      "nameId": "Sereal fortifikasi zat besi",
+      "nameEn": "Iron-fortified cereal",
+      "descriptionId": "Ilustrasi studio Sereal fortifikasi zat besi yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Iron-fortified cereal, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.ironFortifiedCereal.alt"
+    },
+    {
+      "id": "REC-069",
+      "objectId": "food.cabbage",
+      "path": "assets/recommendations/cabbage.webp",
+      "nameId": "Kol",
+      "nameEn": "Cabbage",
+      "descriptionId": "Ilustrasi studio Kol yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Cabbage, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.cabbage.alt"
+    },
+    {
+      "id": "REC-070",
+      "objectId": "food.green-beans",
+      "path": "assets/recommendations/green-beans.webp",
+      "nameId": "Buncis",
+      "nameEn": "Green beans",
+      "descriptionId": "Ilustrasi studio Buncis yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Green beans, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.greenBeans.alt"
+    },
+    {
+      "id": "REC-071",
+      "objectId": "food.anchovies",
+      "path": "assets/recommendations/anchovies.webp",
+      "nameId": "Teri",
+      "nameEn": "Anchovies",
+      "descriptionId": "Ilustrasi studio Teri yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Anchovies, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.anchovies.alt"
+    },
+    {
+      "id": "REC-072",
+      "objectId": "food.sardines",
+      "path": "assets/recommendations/sardines.webp",
+      "nameId": "Sarden",
+      "nameEn": "Sardines",
+      "descriptionId": "Ilustrasi studio Sarden yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Sardines, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.sardines.alt"
+    },
+    {
+      "id": "REC-073",
+      "objectId": "food.mackerel",
+      "path": "assets/recommendations/mackerel.webp",
+      "nameId": "Makarel",
+      "nameEn": "Mackerel",
+      "descriptionId": "Ilustrasi studio Makarel yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Mackerel, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.mackerel.alt"
+    },
+    {
+      "id": "REC-074",
+      "objectId": "food.shellfish",
+      "path": "assets/recommendations/shellfish.webp",
+      "nameId": "Kerang dan udang",
+      "nameEn": "Shellfish",
+      "descriptionId": "Ilustrasi studio Kerang dan udang yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Shellfish, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.shellfish.alt"
+    },
+    {
+      "id": "REC-075",
+      "objectId": "food.meat-extract",
+      "path": "assets/recommendations/meat-extract.webp",
+      "nameId": "Kaldu atau ekstrak daging",
+      "nameEn": "Meat extract or concentrated gravy",
+      "descriptionId": "Ilustrasi studio Kaldu atau ekstrak daging yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Meat extract or concentrated gravy, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.meatExtract.alt"
+    },
+    {
+      "id": "REC-076",
+      "objectId": "food.smoked-meat",
+      "path": "assets/recommendations/smoked-meat.webp",
+      "nameId": "Daging asap",
+      "nameEn": "Smoked meat",
+      "descriptionId": "Ilustrasi studio Daging asap yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Smoked meat, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.smokedMeat.alt"
+    },
+    {
+      "id": "REC-077",
+      "objectId": "food.ham-corned-beef",
+      "path": "assets/recommendations/ham-corned-beef.webp",
+      "nameId": "Ham atau kornet",
+      "nameEn": "Ham or corned beef",
+      "descriptionId": "Ilustrasi studio Ham atau kornet yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Ham or corned beef, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.hamCornedBeef.alt"
+    },
+    {
+      "id": "REC-078",
+      "objectId": "food.fatty-meat",
+      "path": "assets/recommendations/fatty-meat.webp",
+      "nameId": "Daging berlemak",
+      "nameEn": "Fatty meat",
+      "descriptionId": "Ilustrasi studio Daging berlemak yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Fatty meat, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.fattyMeat.alt"
+    },
+    {
+      "id": "REC-079",
+      "objectId": "food.chicken-skin",
+      "path": "assets/recommendations/chicken-skin.webp",
+      "nameId": "Kulit ayam",
+      "nameEn": "Chicken skin",
+      "descriptionId": "Ilustrasi studio Kulit ayam yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Chicken skin, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.chickenSkin.alt"
+    },
+    {
+      "id": "REC-080",
+      "objectId": "food.salted-chips",
+      "path": "assets/recommendations/salted-chips.webp",
+      "nameId": "Keripik asin",
+      "nameEn": "Salted chips",
+      "descriptionId": "Ilustrasi studio Keripik asin yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Salted chips, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.saltedChips.alt"
+    },
+    {
+      "id": "REC-081",
+      "objectId": "food.instant-soup",
+      "path": "assets/recommendations/instant-soup.webp",
+      "nameId": "Sup instan",
+      "nameEn": "Instant soup",
+      "descriptionId": "Ilustrasi studio Sup instan yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Instant soup, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.instantSoup.alt"
+    },
+    {
+      "id": "REC-082",
+      "objectId": "food.pickles",
+      "path": "assets/recommendations/pickles.webp",
+      "nameId": "Acar atau asinan",
+      "nameEn": "Pickles",
+      "descriptionId": "Ilustrasi studio Acar atau asinan yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Pickles, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.pickles.alt"
+    },
+    {
+      "id": "REC-083",
+      "objectId": "food.salted-crackers",
+      "path": "assets/recommendations/salted-crackers.webp",
+      "nameId": "Biskuit asin",
+      "nameEn": "Salted crackers",
+      "descriptionId": "Ilustrasi studio Biskuit asin yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Salted crackers, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.saltedCrackers.alt"
+    },
+    {
+      "id": "REC-084",
+      "objectId": "food.white-bread",
+      "path": "assets/recommendations/white-bread.webp",
+      "nameId": "Roti putih",
+      "nameEn": "White bread",
+      "descriptionId": "Ilustrasi studio Roti putih yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of White bread, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.whiteBread.alt"
+    },
+    {
+      "id": "REC-085",
+      "objectId": "food.white-rice",
+      "path": "assets/recommendations/white-rice.webp",
+      "nameId": "Nasi putih",
+      "nameEn": "White rice",
+      "descriptionId": "Ilustrasi studio Nasi putih yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of White rice, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.whiteRice.alt"
+    },
+    {
+      "id": "REC-086",
+      "objectId": "food.pastries",
+      "path": "assets/recommendations/pastries.webp",
+      "nameId": "Kue atau pastry",
+      "nameEn": "Pastries",
+      "descriptionId": "Ilustrasi studio Kue atau pastry yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Pastries, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.pastries.alt"
+    },
+    {
+      "id": "REC-087",
+      "objectId": "food.donuts",
+      "path": "assets/recommendations/donuts.webp",
+      "nameId": "Donat",
+      "nameEn": "Doughnuts",
+      "descriptionId": "Ilustrasi studio Donat yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Doughnuts, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.donuts.alt"
+    },
+    {
+      "id": "REC-088",
+      "objectId": "food.ice-cream",
+      "path": "assets/recommendations/ice-cream.webp",
+      "nameId": "Es krim",
+      "nameEn": "Ice cream",
+      "descriptionId": "Ilustrasi studio Es krim yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Ice cream, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.iceCream.alt"
+    },
+    {
+      "id": "REC-089",
+      "objectId": "food.full-fat-cream",
+      "path": "assets/recommendations/full-fat-cream.webp",
+      "nameId": "Krim atau susu tinggi lemak",
+      "nameEn": "Full-fat cream or dairy",
+      "descriptionId": "Ilustrasi studio Krim atau susu tinggi lemak yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Full-fat cream or dairy, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.fullFatCream.alt"
+    },
+    {
+      "id": "REC-090",
+      "objectId": "food.mayonnaise",
+      "path": "assets/recommendations/mayonnaise.webp",
+      "nameId": "Mayones",
+      "nameEn": "Mayonnaise",
+      "descriptionId": "Ilustrasi studio Mayones yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Mayonnaise, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.mayonnaise.alt"
+    },
+    {
+      "id": "REC-091",
+      "objectId": "drink.sweetened-coffee",
+      "path": "assets/recommendations/sweetened-coffee.webp",
+      "nameId": "Kopi manis",
+      "nameEn": "Sweetened coffee",
+      "descriptionId": "Ilustrasi studio Kopi manis yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Sweetened coffee, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.sweetenedCoffee.alt"
+    },
+    {
+      "id": "REC-092",
+      "objectId": "drink.boba",
+      "path": "assets/recommendations/boba.webp",
+      "nameId": "Minuman boba",
+      "nameEn": "Boba drink",
+      "descriptionId": "Ilustrasi studio Minuman boba yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Boba drink, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.boba.alt"
+    },
+    {
+      "id": "REC-093",
+      "objectId": "drink.fruit-drink",
+      "path": "assets/recommendations/fruit-drink.webp",
+      "nameId": "Minuman buah berpemanis",
+      "nameEn": "Sweetened fruit drink",
+      "descriptionId": "Ilustrasi studio Minuman buah berpemanis yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Sweetened fruit drink, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.fruitDrink.alt"
+    },
+    {
+      "id": "REC-094",
+      "objectId": "drink.energy-drink",
+      "path": "assets/recommendations/energy-drink.webp",
+      "nameId": "Minuman energi",
+      "nameEn": "Energy drink",
+      "descriptionId": "Ilustrasi studio Minuman energi yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Energy drink, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.energyDrink.alt"
+    },
+    {
+      "id": "REC-095",
+      "objectId": "drink.juice-100-percent",
+      "path": "assets/recommendations/juice-100-percent.webp",
+      "nameId": "Jus buah 100%",
+      "nameEn": "100% fruit juice",
+      "descriptionId": "Ilustrasi studio Jus buah 100% yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of 100% fruit juice, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.juice100Percent.alt"
+    },
+    {
+      "id": "REC-096",
+      "objectId": "safety.hard-candy",
+      "path": "assets/recommendations/hard-candy.webp",
+      "nameId": "Permen keras",
+      "nameEn": "Hard candy",
+      "descriptionId": "Ilustrasi studio Permen keras yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Hard candy, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.hardCandy.alt"
+    },
+    {
+      "id": "REC-097",
+      "objectId": "safety.dates-raisins",
+      "path": "assets/recommendations/dates-raisins.webp",
+      "nameId": "Kurma atau kismis",
+      "nameEn": "Dates or raisins",
+      "descriptionId": "Ilustrasi studio Kurma atau kismis yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Dates or raisins, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.datesRaisins.alt"
+    },
+    {
+      "id": "REC-098",
+      "objectId": "drink.spirits",
+      "path": "assets/recommendations/spirits.webp",
+      "nameId": "Minuman beralkohol keras",
+      "nameEn": "Distilled spirits",
+      "descriptionId": "Ilustrasi studio Minuman beralkohol keras yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Distilled spirits, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.spirits.alt"
+    },
+    {
+      "id": "REC-099",
+      "objectId": "drink.black-tea",
+      "path": "assets/recommendations/black-tea.webp",
+      "nameId": "Teh hitam tawar",
+      "nameEn": "Plain black tea",
+      "descriptionId": "Ilustrasi studio Teh hitam tawar yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Plain black tea, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.blackTea.alt"
+    },
+    {
+      "id": "REC-100",
+      "objectId": "drink.coffee",
+      "path": "assets/recommendations/coffee.webp",
+      "nameId": "Kopi hitam tawar",
+      "nameEn": "Plain black coffee",
+      "descriptionId": "Ilustrasi studio Kopi hitam tawar yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Plain black coffee, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.coffee.alt"
+    },
+    {
+      "id": "REC-101",
+      "objectId": "food.potato",
+      "path": "assets/recommendations/potato.webp",
+      "nameId": "Kentang",
+      "nameEn": "Potato",
+      "descriptionId": "Ilustrasi studio Kentang yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Potato, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.potato.alt"
+    },
+    {
+      "id": "REC-102",
+      "objectId": "food.peas-split",
+      "path": "assets/recommendations/peas-split.webp",
+      "nameId": "Kacang polong belah",
+      "nameEn": "Split peas",
+      "descriptionId": "Ilustrasi studio Kacang polong belah yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Split peas, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.peasSplit.alt"
+    },
+    {
+      "id": "REC-103",
+      "objectId": "food.trans-fat-snack",
+      "path": "assets/recommendations/trans-fat-snack.webp",
+      "nameId": "Camilan dengan lemak trans",
+      "nameEn": "Trans-fat snack product",
+      "descriptionId": "Ilustrasi studio Camilan dengan lemak trans yang diletakkan di tengah dengan latar putih polos.",
+      "descriptionEn": "Studio illustration of Trans-fat snack product, centered on a plain white background.",
+      "imageAltKey": "nutrition.object.transFatSnack.alt"
+    }
+  ]
+}
