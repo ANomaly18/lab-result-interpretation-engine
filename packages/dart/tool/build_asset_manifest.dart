@@ -4,7 +4,9 @@ import 'dart:io';
 import 'package:lhp_interpretation_engine/lhp_interpretation_engine.dart';
 
 void main() {
-  final sourceFile = File('assets/recommendations/source-manifest.json');
+  final sourceFile = File(
+    '../../assets/recommendations/source-manifest.json',
+  );
   final source =
       jsonDecode(sourceFile.readAsStringSync()) as Map<String, Object?>;
   final sourceAssets = source['assets']! as List<Object?>;
@@ -26,7 +28,9 @@ void main() {
       'assets/images/recommendations/',
       'assets/recommendations/',
     );
-    if (!File(path).existsSync()) throw StateError('missing asset $path');
+    if (!File('../../$path').existsSync()) {
+      throw StateError('missing asset $path');
+    }
     assets.add({
       'id': sourceEntry['id'],
       'objectId': objectId,
@@ -49,7 +53,7 @@ void main() {
     'license': 'MIT; see ../../LICENSE and ../../ASSET_PROVENANCE.md',
     'assets': assets,
   };
-  File('assets/recommendations/manifest.json').writeAsStringSync(
+  File('../../assets/recommendations/manifest.json').writeAsStringSync(
     '${const JsonEncoder.withIndent('  ').convert(output)}\n',
   );
 }

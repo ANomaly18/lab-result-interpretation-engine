@@ -1,0 +1,26 @@
+{
+  "name": "lab-result-interpretation-engine-javascript",
+  "version": "0.2.0",
+  "description": "Deterministic lab-result interpretation, unit conversion, safety levels, and structured recommendation engine.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "exports": "./index.js",
+  "files": [
+    "constants.js",
+    "data-access.js",
+    "data.js",
+    "engine.js",
+    "index.js",
+    "models.js",
+    "recommendations.js",
+    "unit-converter.js",
+    "validation.js"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

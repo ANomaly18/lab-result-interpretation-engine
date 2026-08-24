@@ -8,7 +8,9 @@ void main() {
   test('every recommendation object has an image and descriptions', () {
     final manifest =
         jsonDecode(
-              File('assets/recommendations/manifest.json').readAsStringSync(),
+              File(
+                '../../assets/recommendations/manifest.json',
+              ).readAsStringSync(),
             )
             as Map<String, Object?>;
     final assets = manifest['assets']! as List<Object?>;
@@ -19,7 +21,7 @@ void main() {
       final item = raw! as Map<String, Object?>;
       final objectId = item['objectId']! as String;
       objectIds.add(objectId);
-      final file = File(item['path']! as String);
+      final file = File('../../${item['path']! as String}');
       expect(file.existsSync(), isTrue, reason: objectId);
       expect(_hasWebpHeader(file), isTrue, reason: objectId);
       expect((item['nameId']! as String).trim(), isNotEmpty, reason: objectId);

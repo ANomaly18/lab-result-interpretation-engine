@@ -8,4 +8,6 @@ Changes to cut-offs, units, action levels, recommendation conflicts, safety mess
 4. clinical/editorial review status;
 5. confirmation that fixtures contain synthetic data only.
 
+After changing structured rules or recommendations, regenerate the JavaScript snapshot and cross-runtime fixtures from `packages/dart/tool`, then run both Dart and JavaScript tests.
+
 Generated or contributed images require provenance, redistribution rights, neutral descriptions, and accessibility text.

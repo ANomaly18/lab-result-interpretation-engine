@@ -1,0 +1,1008 @@
+[
+  {
+    "id": "uric-male-normal",
+    "context": {
+      "metric": "uricAcid",
+      "sex": "male",
+      "ageYears": 35,
+      "interpretedAtMs": 0
+    },
+    "measurement": {
+      "value1": 6.5
+    },
+    "expected": {
+      "matchedRuleId": "RULE-UA-M-16P-NORMAL",
+      "status": "normal",
+      "actionLevel": "selfCare",
+      "summaryKey": "interpretation.uric.normal",
+      "recommendationPackageIds": [
+        "NUT-UA-NORMAL"
+      ],
+      "sourceIds": [
+        "SRC-CLIN-MAYO-URIC",
+        "SRC-CLIN-ACR-GOUT",
+        "SRC-CLIN-CDC-GOUT"
+      ],
+      "outOfSupportedAgeRange": false,
+      "fallbackNoteKey": null,
+      "facts": {
+        "schemaVersion": 3,
+        "metric": "uricAcid",
+        "ageYears": 35,
+        "sex": "male",
+        "value": 6.5,
+        "reviewStatus": "clinical-review-required"
+      },
+      "guidance": {
+        "highestActionLevel": "selfCare",
+        "isUrgentSafetyMode": false,
+        "itemKeys": [
+          "nut.core.prefer.vegetables",
+          "nut.core.prefer.water",
+          "nut.core.limit.sugary-drinks",
+          "nut.core.limit.red-meat",
+          "nut.core.avoid.excess-alcohol"
+        ],
+        "objectAdviceKeys": [
+          "obj.base.water",
+          "obj.base.tempe",
+          "obj.base.tofu",
+          "obj.base.vegetables",
+          "obj.base.papaya",
+          "obj.ua.normal.milk",
+          "obj.ua.normal.yogurt",
+          "obj.exp.ua.normal.apple",
+          "obj.exp.ua.normal.cucumber",
+          "obj.base.soda",
+          "obj.ua.normal.beef",
+          "obj.exp.ua.normal.salmon",
+          "obj.ua.normal.beer"
+        ],
+        "disclaimers": [
+          "disclaimer.nutrition.general"
+        ]
+      }
+    }
+  },
+  {
+    "id": "uric-male-high",
+    "context": {
+      "metric": "uricAcid",
+      "sex": "male",
+      "ageYears": 35,
+      "interpretedAtMs": 0
+    },
+    "measurement": {
+      "value1": 7.1
+    },
+    "expected": {
+      "matchedRuleId": "RULE-UA-M-16P-NORMAL",
+      "status": "normal",
+      "actionLevel": "selfCare",
+      "summaryKey": "interpretation.uric.normal",
+      "recommendationPackageIds": [
+        "NUT-UA-NORMAL"
+      ],
+      "sourceIds": [
+        "SRC-CLIN-MAYO-URIC",
+        "SRC-CLIN-ACR-GOUT",
+        "SRC-CLIN-CDC-GOUT"
+      ],
+      "outOfSupportedAgeRange": false,
+      "fallbackNoteKey": null,
+      "facts": {
+        "schemaVersion": 3,
+        "metric": "uricAcid",
+        "ageYears": 35,
+        "sex": "male",
+        "value": 7.1,
+        "reviewStatus": "clinical-review-required"
+      },
+      "guidance": {
+        "highestActionLevel": "selfCare",
+        "isUrgentSafetyMode": false,
+        "itemKeys": [
+          "nut.core.prefer.vegetables",
+          "nut.core.prefer.water",
+          "nut.core.limit.sugary-drinks",
+          "nut.core.limit.red-meat",
+          "nut.core.avoid.excess-alcohol"
+        ],
+        "objectAdviceKeys": [
+          "obj.base.water",
+          "obj.base.tempe",
+          "obj.base.tofu",
+          "obj.base.vegetables",
+          "obj.base.papaya",
+          "obj.ua.normal.milk",
+          "obj.ua.normal.yogurt",
+          "obj.exp.ua.normal.apple",
+          "obj.exp.ua.normal.cucumber",
+          "obj.base.soda",
+          "obj.ua.normal.beef",
+          "obj.exp.ua.normal.salmon",
+          "obj.ua.normal.beer"
+        ],
+        "disclaimers": [
+          "disclaimer.nutrition.general"
+        ]
+      }
+    }
+  },
+  {
+    "id": "glucose-fasting-low",
+    "context": {
+      "metric": "glucose",
+      "subtype": "fasting",
+      "sex": "male",
+      "ageYears": 35,
+      "interpretedAtMs": 0
+    },
+    "measurement": {
+      "value1": 69.0
+    },
+    "expected": {
+      "matchedRuleId": "RULE-GLU-ANY-LOW",
+      "status": "low",
+      "actionLevel": "repeatOrConfirm",
+      "summaryKey": "interpretation.glucose.low",
+      "recommendationPackageIds": [
+        "NUT-GLU-LOW"
+      ],
+      "sourceIds": [
+        "SRC-CLIN-ADA-2026-HYPO"
+      ],
+      "outOfSupportedAgeRange": false,
+      "fallbackNoteKey": null,
+      "facts": {
+        "schemaVersion": 3,
+        "metric": "glucose",
+        "ageYears": 35,
+        "sex": "male",
+        "value": 69.0,
+        "reviewStatus": "clinical-review-required",
+        "subtype": "fasting"
+      },
+      "guidance": {
+        "highestActionLevel": "repeatOrConfirm",
+        "isUrgentSafetyMode": true,
+        "itemKeys": [
+          "nut.glu.safety.no-oral-if-unconscious",
+          "nut.glu.safety.fast-carbs-if-conscious"
+        ],
+        "objectAdviceKeys": [
+          "obj.glu.low.tablets",
+          "obj.glu.low.gel",
+          "obj.glu.low.sugar",
+          "obj.glu.low.soda",
+          "obj.glu.low.juice",
+          "obj.glu.low.hard-candy",
+          "obj.glu.low.dates-raisins",
+          "obj.glu.low.fruit-drink",
+          "obj.glu.low.chocolate"
+        ],
+        "disclaimers": [
+          "disclaimer.nutrition.general",
+          "disclaimer.nutrition.urgentFirst"
+        ]
+      }
+    }
+  },
+  {
+    "id": "glucose-fasting-caution",
+    "context": {
+      "metric": "glucose",
+      "subtype": "fasting",
+      "sex": "male",
+      "ageYears": 35,
+      "interpretedAtMs": 0
+    },
+    "measurement": {
+      "value1": 110.0
+    },
+    "expected": {
+      "matchedRuleId": "RULE-GLU-FAST-CAUTION",
+      "status": "caution",
+      "actionLevel": "repeatOrConfirm",
+      "summaryKey": "interpretation.glucose.caution",
+      "recommendationPackageIds": [
+        "NUT-GLU-CAUTION"
+      ],
+      "sourceIds": [
+        "SRC-CLIN-KEMKES-CKG-2026",
+        "SRC-CLIN-ADA-2026-DIAG"
+      ],
+      "outOfSupportedAgeRange": false,
+      "fallbackNoteKey": null,
+      "facts": {
+        "schemaVersion": 3,
+        "metric": "glucose",
+        "ageYears": 35,
+        "sex": "male",
+        "value": 110.0,
+        "reviewStatus": "clinical-review-required",
+        "subtype": "fasting"
+      },
+      "guidance": {
+        "highestActionLevel": "repeatOrConfirm",
+        "isUrgentSafetyMode": false,
+        "itemKeys": [
+          "nut.core.prefer.vegetables",
+          "nut.core.prefer.whole-fruit",
+          "nut.core.prefer.water",
+          "nut.core.prefer.lean-protein",
+          "nut.core.prefer.whole-grains",
+          "nut.core.limit.sugary-drinks",
+          "nut.core.limit.refined-carbs",
+          "nut.core.avoid.daily-ssb"
+        ],
+        "objectAdviceKeys": [
+          "obj.base.water",
+          "obj.base.tempe",
+          "obj.base.vegetables",
+          "obj.base.papaya",
+          "obj.base.oats",
+          "obj.glu.normal.fish",
+          "obj.glu.normal.rice",
+          "obj.exp.glu.normal.lentils",
+          "obj.exp.glu.normal.barley",
+          "obj.exp.glu.normal.whole-wheat-bread",
+          "obj.glu.high.sweetTea",
+          "obj.glu.high.noodles",
+          "obj.exp.glu.limit.white-bread",
+          "obj.exp.glu.limit.white-rice",
+          "obj.exp.glu.limit.pastries",
+          "obj.exp.glu.limit.donuts",
+          "obj.exp.glu.limit.boba",
+          "obj.exp.glu.limit.sweetened-coffee",
+          "obj.exp.glu.limit.fruit-drink",
+          "obj.glu.high.soda",
+          "obj.exp.glu.avoid.energy-drink"
+        ],
+        "disclaimers": [
+          "disclaimer.nutrition.general"
+        ]
+      }
+    }
+  },
+  {
+    "id": "glucose-random-high",
+    "context": {
+      "metric": "glucose",
+      "subtype": "random",
+      "sex": "male",
+      "ageYears": 35,
+      "interpretedAtMs": 0
+    },
+    "measurement": {
+      "value1": 205.0
+    },
+    "expected": {
+      "matchedRuleId": "RULE-GLU-RANDOM-HIGH",
+      "status": "high",
+      "actionLevel": "clinicalReview",
+      "summaryKey": "interpretation.glucose.high",
+      "recommendationPackageIds": [
+        "NUT-GLU-HIGH"
+      ],
+      "sourceIds": [
+        "SRC-CLIN-KEMKES-CKG-2026",
+        "SRC-CLIN-ADA-2026-DIAG"
+      ],
+      "outOfSupportedAgeRange": false,
+      "fallbackNoteKey": null,
+      "facts": {
+        "schemaVersion": 3,
+        "metric": "glucose",
+        "ageYears": 35,
+        "sex": "male",
+        "value": 205.0,
+        "reviewStatus": "clinical-review-required",
+        "subtype": "random"
+      },
+      "guidance": {
+        "highestActionLevel": "clinicalReview",
+        "isUrgentSafetyMode": false,
+        "itemKeys": [
+          "nut.core.prefer.vegetables",
+          "nut.core.prefer.whole-fruit",
+          "nut.core.prefer.water",
+          "nut.core.prefer.lean-protein",
+          "nut.core.prefer.whole-grains",
+          "nut.core.limit.sugary-drinks",
+          "nut.core.limit.refined-carbs",
+          "nut.core.avoid.daily-ssb",
+          "nut.core.avoid.detox-claims"
+        ],
+        "objectAdviceKeys": [
+          "obj.base.water",
+          "obj.base.tempe",
+          "obj.base.vegetables",
+          "obj.base.papaya",
+          "obj.base.oats",
+          "obj.glu.normal.fish",
+          "obj.glu.normal.rice",
+          "obj.exp.glu.normal.lentils",
+          "obj.exp.glu.normal.barley",
+          "obj.exp.glu.normal.whole-wheat-bread",
+          "obj.glu.high.sweetTea",
+          "obj.glu.high.noodles",
+          "obj.exp.glu.limit.white-bread",
+          "obj.exp.glu.limit.white-rice",
+          "obj.exp.glu.limit.pastries",
+          "obj.exp.glu.limit.donuts",
+          "obj.exp.glu.limit.boba",
+          "obj.exp.glu.limit.sweetened-coffee",
+          "obj.exp.glu.limit.fruit-drink",
+          "obj.glu.high.soda",
+          "obj.exp.glu.avoid.energy-drink"
+        ],
+        "disclaimers": [
+          "disclaimer.nutrition.general"
+        ]
+      }
+    }
+  },
+  {
+    "id": "hemoglobin-female-low",
+    "context": {
+      "metric": "hemoglobin",
+      "sex": "female",
+      "ageYears": 32,
+      "interpretedAtMs": 0
+    },
+    "measurement": {
+      "value1": 11.5
+    },
+    "expected": {
+      "matchedRuleId": "RULE-HGB-ADULT-F-CAUTION",
+      "status": "caution",
+      "actionLevel": "repeatOrConfirm",
+      "summaryKey": "interpretation.hb.caution",
+      "recommendationPackageIds": [
+        "NUT-HB-LOW"
+      ],
+      "sourceIds": [
+        "SRC-CLIN-WHO-HB-2024",
+        "SRC-CLIN-WHO-HB-TABLE",
+        "SRC-CLIN-MAYO-HGB",
+        "SRC-NUT-WHO-ANAEMIA-2025"
+      ],
+      "outOfSupportedAgeRange": false,
+      "fallbackNoteKey": null,
+      "facts": {
+        "schemaVersion": 3,
+        "metric": "hemoglobin",
+        "ageYears": 32,
+        "sex": "female",
+        "value": 11.5,
+        "reviewStatus": "clinical-review-required"
+      },
+      "guidance": {
+        "highestActionLevel": "repeatOrConfirm",
+        "isUrgentSafetyMode": false,
+        "itemKeys": [
+          "nut.core.prefer.plant-protein",
+          "nut.core.prefer.fish-poultry",
+          "nut.core.prefer.vitamin-c-foods",
+          "nut.core.limit.tea-coffee-with-iron-meals",
+          "nut.core.avoid.iron-supplement-self"
+        ],
+        "objectAdviceKeys": [
+          "obj.hb.low.fish",
+          "obj.hb.low.chicken",
+          "obj.exp.hb.low.spinach",
+          "obj.exp.hb.low.lentils",
+          "obj.hb.low.beef",
+          "obj.exp.hb.low.chickpeas",
+          "obj.exp.hb.low.kidney-beans",
+          "obj.hb.low.tempe",
+          "obj.exp.hb.low.pumpkin-seeds",
+          "obj.hb.low.tofu",
+          "obj.exp.hb.low.iron-fortified-cereal",
+          "obj.hb.low.guava",
+          "obj.hb.low.orange",
+          "obj.exp.hb.low.kiwi",
+          "obj.hb.low.papaya",
+          "obj.exp.hb.low.strawberries",
+          "obj.hb.low.sweetTea",
+          "obj.exp.hb.low.black-tea",
+          "obj.exp.hb.low.coffee",
+          "obj.hb.low.supplement"
+        ],
+        "disclaimers": [
+          "disclaimer.nutrition.general",
+          "disclaimer.nutrition.ironCause"
+        ]
+      }
+    }
+  },
+  {
+    "id": "blood-pressure-normal",
+    "context": {
+      "metric": "bloodPressure",
+      "sex": "male",
+      "ageYears": 45,
+      "interpretedAtMs": 0
+    },
+    "measurement": {
+      "value1": 120.0,
+      "value2": 80.0
+    },
+    "expected": {
+      "matchedRuleId": "RULE-BP-NORMAL",
+      "status": "normal",
+      "actionLevel": "selfCare",
+      "summaryKey": "interpretation.bp.normal",
+      "recommendationPackageIds": [
+        "NUT-BP-NORMAL"
+      ],
+      "sourceIds": [
+        "SRC-CLIN-KEMKES-CKG-2026",
+        "SRC-CLIN-KEMKES-HTN-2026",
+        "SRC-CLIN-AHA-LOW-BP",
+        "SRC-CLIN-WHO-HTN-2025"
+      ],
+      "outOfSupportedAgeRange": false,
+      "fallbackNoteKey": null,
+      "facts": {
+        "schemaVersion": 3,
+        "metric": "bloodPressure",
+        "ageYears": 45,
+        "sex": "male",
+        "value": 120.0,
+        "value2": 80.0,
+        "reviewStatus": "clinical-review-required",
+        "systolic": 120.0,
+        "diastolic": 80.0,
+        "worstComponent": "both"
+      },
+      "guidance": {
+        "highestActionLevel": "selfCare",
+        "isUrgentSafetyMode": false,
+        "itemKeys": [
+          "nut.core.prefer.vegetables",
+          "nut.core.prefer.whole-fruit",
+          "nut.core.prefer.whole-grains",
+          "nut.core.prefer.herbs-over-salt",
+          "nut.core.limit.salty-foods",
+          "nut.core.limit.ultra-processed"
+        ],
+        "objectAdviceKeys": [
+          "obj.base.tempe",
+          "obj.base.vegetables",
+          "obj.base.papaya",
+          "obj.base.oats",
+          "obj.exp.bp.prefer.broccoli",
+          "obj.bp.prefer.tomato",
+          "obj.exp.bp.prefer.spinach",
+          "obj.exp.bp.prefer.sweet-potato",
+          "obj.bp.prefer.yogurt",
+          "obj.exp.bp.prefer.lentils",
+          "obj.exp.bp.prefer.green-beans",
+          "obj.bp.limit.saltedFish",
+          "obj.bp.limit.noodles",
+          "obj.bp.limit.sausage",
+          "obj.exp.bp.limit.salted-chips",
+          "obj.exp.bp.limit.instant-soup",
+          "obj.exp.bp.limit.pickles"
+        ],
+        "disclaimers": [
+          "disclaimer.nutrition.general",
+          "disclaimer.nutrition.kidneyCaution"
+        ]
+      }
+    }
+  },
+  {
+    "id": "blood-pressure-high",
+    "context": {
+      "metric": "bloodPressure",
+      "sex": "male",
+      "ageYears": 45,
+      "interpretedAtMs": 0
+    },
+    "measurement": {
+      "value1": 181.0,
+      "value2": 111.0
+    },
+    "expected": {
+      "matchedRuleId": "RULE-BP-HIGH-G3",
+      "status": "high",
+      "actionLevel": "clinicalReview",
+      "summaryKey": "interpretation.bp.highG3",
+      "recommendationPackageIds": [
+        "NUT-BP-HIGH"
+      ],
+      "sourceIds": [
+        "SRC-CLIN-KEMKES-CKG-2026",
+        "SRC-CLIN-KEMKES-HTN-2026",
+        "SRC-CLIN-AHA-LOW-BP",
+        "SRC-CLIN-WHO-HTN-2025"
+      ],
+      "outOfSupportedAgeRange": false,
+      "fallbackNoteKey": null,
+      "facts": {
+        "schemaVersion": 3,
+        "metric": "bloodPressure",
+        "ageYears": 45,
+        "sex": "male",
+        "value": 181.0,
+        "value2": 111.0,
+        "reviewStatus": "clinical-review-required",
+        "systolic": 181.0,
+        "diastolic": 111.0,
+        "worstComponent": "systolic"
+      },
+      "guidance": {
+        "highestActionLevel": "clinicalReview",
+        "isUrgentSafetyMode": false,
+        "itemKeys": [
+          "nut.bp.safety.seek-care-red-flags",
+          "nut.core.prefer.vegetables",
+          "nut.core.prefer.whole-fruit",
+          "nut.core.prefer.herbs-over-salt",
+          "nut.core.limit.salty-foods",
+          "nut.core.limit.ultra-processed",
+          "nut.core.avoid.potassium-salt-auto",
+          "nut.core.avoid.excess-alcohol"
+        ],
+        "objectAdviceKeys": [
+          "obj.base.tempe",
+          "obj.base.vegetables",
+          "obj.base.papaya",
+          "obj.base.oats",
+          "obj.exp.bp.prefer.broccoli",
+          "obj.bp.prefer.tomato",
+          "obj.exp.bp.prefer.spinach",
+          "obj.exp.bp.prefer.sweet-potato",
+          "obj.exp.bp.prefer.banana",
+          "obj.exp.bp.prefer.lentils",
+          "obj.exp.bp.prefer.chickpeas",
+          "obj.exp.bp.prefer.green-beans",
+          "obj.exp.bp.prefer.olive-oil",
+          "obj.bp.limit.saltedFish",
+          "obj.bp.limit.noodles",
+          "obj.bp.limit.sausage",
+          "obj.exp.bp.limit.ham-corned-beef",
+          "obj.exp.bp.limit.smoked-meat",
+          "obj.exp.bp.limit.salted-chips",
+          "obj.exp.bp.limit.instant-soup",
+          "obj.exp.bp.limit.pickles",
+          "obj.exp.bp.limit.salted-crackers",
+          "obj.exp.bp.limit.meat-extract",
+          "obj.bp.avoid.potassiumSalt",
+          "obj.exp.bp.avoid.spirits",
+          "obj.bp.avoid.beer"
+        ],
+        "disclaimers": [
+          "disclaimer.nutrition.general",
+          "disclaimer.nutrition.kidneyCaution"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bmi-normal",
+    "context": {
+      "metric": "bmi",
+      "sex": "male",
+      "ageYears": 30,
+      "interpretedAtMs": 0
+    },
+    "measurement": {
+      "value1": 170.0,
+      "value2": 60.0
+    },
+    "expected": {
+      "matchedRuleId": "RULE-BMI-ADULT-NORMAL",
+      "status": "normal",
+      "actionLevel": "selfCare",
+      "summaryKey": "interpretation.bmi.normal",
+      "recommendationPackageIds": [
+        "NUT-BMI-NORMAL"
+      ],
+      "sourceIds": [
+        "SRC-CLIN-KEMKES-CKG-2026",
+        "SRC-CLIN-KEMKES-OBESITY-2025",
+        "SRC-CLIN-WHO-OBESITY-2025",
+        "SRC-CLIN-WHO-CHILD-BMI"
+      ],
+      "outOfSupportedAgeRange": false,
+      "fallbackNoteKey": null,
+      "facts": {
+        "schemaVersion": 3,
+        "metric": "bmi",
+        "ageYears": 30,
+        "sex": "male",
+        "value": 20.761245674740486,
+        "value2": 60.0,
+        "reviewStatus": "clinical-review-required",
+        "heightCm": 170.0,
+        "weightKg": 60.0,
+        "bmi": 20.761245674740486
+      },
+      "guidance": {
+        "highestActionLevel": "selfCare",
+        "isUrgentSafetyMode": false,
+        "itemKeys": [
+          "nut.core.prefer.vegetables",
+          "nut.core.prefer.whole-fruit",
+          "nut.core.prefer.water",
+          "nut.core.prefer.lean-protein",
+          "nut.core.limit.sugary-drinks"
+        ],
+        "objectAdviceKeys": [
+          "obj.base.water",
+          "obj.base.tempe",
+          "obj.base.vegetables",
+          "obj.exp.base.broccoli",
+          "obj.base.papaya",
+          "obj.base.oats",
+          "obj.exp.base.whole-wheat-bread",
+          "obj.exp.base.apple",
+          "obj.base.soda",
+          "obj.base.fried",
+          "obj.exp.bmi.limit.salted-chips",
+          "obj.exp.bmi.limit.pastries",
+          "obj.exp.bmi.limit.boba"
+        ],
+        "disclaimers": [
+          "disclaimer.nutrition.general"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bmi-child-fallback",
+    "context": {
+      "metric": "bmi",
+      "sex": "male",
+      "ageYears": 12,
+      "interpretedAtMs": 0
+    },
+    "measurement": {
+      "value1": 150.0,
+      "value2": 50.0
+    },
+    "expected": {
+      "matchedRuleId": "RULE-BMI-ADULT-NORMAL",
+      "status": "normal",
+      "actionLevel": "repeatOrConfirm",
+      "summaryKey": "interpretation.bmi.normal",
+      "recommendationPackageIds": [
+        "NUT-BMI-NORMAL"
+      ],
+      "sourceIds": [
+        "SRC-CLIN-KEMKES-CKG-2026",
+        "SRC-CLIN-KEMKES-OBESITY-2025",
+        "SRC-CLIN-WHO-OBESITY-2025",
+        "SRC-CLIN-WHO-CHILD-BMI"
+      ],
+      "outOfSupportedAgeRange": true,
+      "fallbackNoteKey": "disclaimer.age_fallback",
+      "facts": {
+        "schemaVersion": 3,
+        "metric": "bmi",
+        "ageYears": 12,
+        "sex": "male",
+        "value": 22.22222222222222,
+        "value2": 50.0,
+        "reviewStatus": "clinical-review-required",
+        "heightCm": 150.0,
+        "weightKg": 50.0,
+        "bmi": 22.22222222222222
+      },
+      "guidance": {
+        "highestActionLevel": "repeatOrConfirm",
+        "isUrgentSafetyMode": false,
+        "itemKeys": [
+          "nut.core.prefer.vegetables",
+          "nut.core.prefer.whole-fruit",
+          "nut.core.prefer.water",
+          "nut.core.prefer.lean-protein",
+          "nut.core.limit.sugary-drinks",
+          "nut.core.avoid.crash-diet"
+        ],
+        "objectAdviceKeys": [
+          "obj.base.water",
+          "obj.base.tempe",
+          "obj.base.vegetables",
+          "obj.exp.base.broccoli",
+          "obj.base.papaya",
+          "obj.base.oats",
+          "obj.exp.base.whole-wheat-bread",
+          "obj.exp.base.apple",
+          "obj.base.soda",
+          "obj.base.fried",
+          "obj.exp.bmi.limit.salted-chips",
+          "obj.exp.bmi.limit.pastries",
+          "obj.exp.bmi.limit.boba"
+        ],
+        "disclaimers": [
+          "disclaimer.nutrition.general",
+          "disclaimer.nutrition.ageFallback"
+        ]
+      }
+    }
+  },
+  {
+    "id": "lipid-total-high",
+    "context": {
+      "metric": "lipids",
+      "subtype": "total",
+      "sex": "male",
+      "ageYears": 40,
+      "interpretedAtMs": 0
+    },
+    "measurement": {
+      "value1": 245.0
+    },
+    "expected": {
+      "matchedRuleId": "RULE-TC-ADULT-HIGH",
+      "status": "high",
+      "actionLevel": "clinicalReview",
+      "summaryKey": "interpretation.lipid.total.high",
+      "recommendationPackageIds": [
+        "NUT-LIPID-HIGH"
+      ],
+      "sourceIds": [
+        "SRC-CLIN-KEMKES-CKG-2026",
+        "SRC-CLIN-MEDLINE-TOTAL-CHOL",
+        "SRC-CLIN-MEDLINE-LIPIDS",
+        "SRC-CLIN-NHLBI-PEDS-LIPID",
+        "SRC-CLIN-ACC-AHA-LIPID-2026"
+      ],
+      "outOfSupportedAgeRange": false,
+      "fallbackNoteKey": null,
+      "facts": {
+        "schemaVersion": 3,
+        "metric": "lipids",
+        "ageYears": 40,
+        "sex": "male",
+        "value": 245.0,
+        "analyte": "total",
+        "components": [
+          {
+            "analyte": "total",
+            "value": 245.0,
+            "ruleId": "RULE-TC-ADULT-HIGH",
+            "status": "high",
+            "actionLevel": "clinicalReview",
+            "summaryKey": "interpretation.lipid.total.high",
+            "recommendationPackageIds": [
+              "NUT-LIPID-HIGH"
+            ],
+            "sourceIds": [
+              "SRC-CLIN-KEMKES-CKG-2026",
+              "SRC-CLIN-MEDLINE-TOTAL-CHOL",
+              "SRC-CLIN-MEDLINE-LIPIDS",
+              "SRC-CLIN-NHLBI-PEDS-LIPID",
+              "SRC-CLIN-ACC-AHA-LIPID-2026"
+            ]
+          }
+        ],
+        "overallComponent": "total",
+        "reviewStatus": "clinical-review-required"
+      },
+      "guidance": {
+        "highestActionLevel": "clinicalReview",
+        "isUrgentSafetyMode": false,
+        "itemKeys": [
+          "nut.core.prefer.vegetables",
+          "nut.core.prefer.lean-protein",
+          "nut.core.prefer.soluble-fiber",
+          "nut.core.limit.sugary-drinks",
+          "nut.core.limit.saturated-fat",
+          "nut.core.limit.refined-carbs",
+          "nut.core.avoid.excess-alcohol"
+        ],
+        "objectAdviceKeys": [
+          "obj.base.vegetables",
+          "obj.exp.lipid.prefer.barley",
+          "obj.lipid.prefer.beans",
+          "obj.exp.lipid.prefer.lentils",
+          "obj.base.papaya",
+          "obj.exp.lipid.prefer.chickpeas",
+          "obj.base.oats",
+          "obj.lipid.prefer.nuts",
+          "obj.exp.lipid.prefer.salmon",
+          "obj.lipid.prefer.avocado",
+          "obj.exp.lipid.prefer.walnuts",
+          "obj.exp.lipid.prefer.chia",
+          "obj.exp.lipid.prefer.flax",
+          "obj.exp.lipid.prefer.olive-oil",
+          "obj.exp.lipid.prefer.canola-oil",
+          "obj.lipid.limit.butter",
+          "obj.lipid.limit.coconut",
+          "obj.exp.lipid.limit.fatty-meat",
+          "obj.exp.lipid.limit.chicken-skin",
+          "obj.lipid.limit.fried",
+          "obj.exp.lipid.limit.smoked-meat",
+          "obj.lipid.limit.sausage",
+          "obj.exp.lipid.limit.ham-corned-beef",
+          "obj.exp.lipid.limit.full-fat-cream",
+          "obj.exp.lipid.limit.mayonnaise",
+          "obj.exp.lipid.limit.pastries",
+          "obj.exp.lipid.limit.donuts",
+          "obj.exp.lipid.limit.ice-cream",
+          "obj.exp.lipid.avoid.trans-fat-snack"
+        ],
+        "disclaimers": [
+          "disclaimer.nutrition.general"
+        ]
+      }
+    }
+  },
+  {
+    "id": "lipid-panel-mixed",
+    "context": {
+      "metric": "lipids",
+      "sex": "male",
+      "ageYears": 40,
+      "interpretedAtMs": 0
+    },
+    "measurement": {
+      "value1": 180.0,
+      "value2": 165.0,
+      "value3": 35.0,
+      "value4": 220.0
+    },
+    "expected": {
+      "matchedRuleId": "RULE-TC-ADULT-NORMAL",
+      "status": "high",
+      "actionLevel": "clinicalReview",
+      "summaryKey": "interpretation.lipid.ldl.high",
+      "recommendationPackageIds": [
+        "NUT-LIPID-NORMAL",
+        "NUT-LIPID-HIGH",
+        "NUT-LIPID-CAUTION"
+      ],
+      "sourceIds": [
+        "SRC-CLIN-KEMKES-CKG-2026",
+        "SRC-CLIN-MEDLINE-TOTAL-CHOL",
+        "SRC-CLIN-MEDLINE-LIPIDS",
+        "SRC-CLIN-NHLBI-PEDS-LIPID",
+        "SRC-CLIN-ACC-AHA-LIPID-2026"
+      ],
+      "outOfSupportedAgeRange": false,
+      "fallbackNoteKey": null,
+      "facts": {
+        "schemaVersion": 3,
+        "metric": "lipids",
+        "ageYears": 40,
+        "sex": "male",
+        "value": 180.0,
+        "value2": 165.0,
+        "value3": 35.0,
+        "value4": 220.0,
+        "analyte": "total",
+        "components": [
+          {
+            "analyte": "total",
+            "value": 180.0,
+            "ruleId": "RULE-TC-ADULT-NORMAL",
+            "status": "normal",
+            "actionLevel": "selfCare",
+            "summaryKey": "interpretation.lipid.total.normal",
+            "recommendationPackageIds": [
+              "NUT-LIPID-NORMAL"
+            ],
+            "sourceIds": [
+              "SRC-CLIN-KEMKES-CKG-2026",
+              "SRC-CLIN-MEDLINE-TOTAL-CHOL",
+              "SRC-CLIN-MEDLINE-LIPIDS",
+              "SRC-CLIN-NHLBI-PEDS-LIPID",
+              "SRC-CLIN-ACC-AHA-LIPID-2026"
+            ]
+          },
+          {
+            "analyte": "ldl",
+            "value": 165.0,
+            "ruleId": "RULE-LDL-ADULT-HIGH",
+            "status": "high",
+            "actionLevel": "clinicalReview",
+            "summaryKey": "interpretation.lipid.ldl.high",
+            "recommendationPackageIds": [
+              "NUT-LIPID-HIGH"
+            ],
+            "sourceIds": [
+              "SRC-CLIN-KEMKES-CKG-2026",
+              "SRC-CLIN-MEDLINE-TOTAL-CHOL",
+              "SRC-CLIN-MEDLINE-LIPIDS",
+              "SRC-CLIN-NHLBI-PEDS-LIPID",
+              "SRC-CLIN-ACC-AHA-LIPID-2026"
+            ]
+          },
+          {
+            "analyte": "hdl",
+            "value": 35.0,
+            "ruleId": "RULE-HDL-M-LOW",
+            "status": "low",
+            "actionLevel": "clinicalReview",
+            "summaryKey": "interpretation.lipid.hdl.low",
+            "recommendationPackageIds": [
+              "NUT-LIPID-CAUTION"
+            ],
+            "sourceIds": [
+              "SRC-CLIN-KEMKES-CKG-2026",
+              "SRC-CLIN-MEDLINE-TOTAL-CHOL",
+              "SRC-CLIN-MEDLINE-LIPIDS",
+              "SRC-CLIN-NHLBI-PEDS-LIPID",
+              "SRC-CLIN-ACC-AHA-LIPID-2026"
+            ]
+          },
+          {
+            "analyte": "triglycerides",
+            "value": 220.0,
+            "ruleId": "RULE-TG-ADULT-HIGH",
+            "status": "high",
+            "actionLevel": "clinicalReview",
+            "summaryKey": "interpretation.lipid.tg.high",
+            "recommendationPackageIds": [
+              "NUT-LIPID-HIGH"
+            ],
+            "sourceIds": [
+              "SRC-CLIN-KEMKES-CKG-2026",
+              "SRC-CLIN-MEDLINE-TOTAL-CHOL",
+              "SRC-CLIN-MEDLINE-LIPIDS",
+              "SRC-CLIN-NHLBI-PEDS-LIPID",
+              "SRC-CLIN-ACC-AHA-LIPID-2026"
+            ]
+          }
+        ],
+        "overallComponent": "ldl",
+        "reviewStatus": "clinical-review-required"
+      },
+      "guidance": {
+        "highestActionLevel": "clinicalReview",
+        "isUrgentSafetyMode": false,
+        "itemKeys": [
+          "nut.core.prefer.vegetables",
+          "nut.core.prefer.whole-fruit",
+          "nut.core.prefer.lean-protein",
+          "nut.core.prefer.soluble-fiber",
+          "nut.core.limit.sugary-drinks",
+          "nut.core.limit.ultra-processed",
+          "nut.core.limit.saturated-fat",
+          "nut.core.limit.refined-carbs",
+          "nut.core.avoid.excess-alcohol"
+        ],
+        "objectAdviceKeys": [
+          "obj.base.vegetables",
+          "obj.exp.lipid.prefer.barley",
+          "obj.lipid.prefer.beans",
+          "obj.exp.lipid.prefer.lentils",
+          "obj.base.papaya",
+          "obj.exp.lipid.prefer.chickpeas",
+          "obj.base.oats",
+          "obj.lipid.prefer.nuts",
+          "obj.exp.lipid.prefer.salmon",
+          "obj.lipid.prefer.avocado",
+          "obj.exp.lipid.prefer.walnuts",
+          "obj.exp.lipid.prefer.chia",
+          "obj.exp.lipid.prefer.flax",
+          "obj.exp.lipid.prefer.olive-oil",
+          "obj.exp.lipid.prefer.canola-oil",
+          "obj.lipid.limit.butter",
+          "obj.lipid.limit.coconut",
+          "obj.exp.lipid.limit.fatty-meat",
+          "obj.exp.lipid.limit.chicken-skin",
+          "obj.lipid.limit.fried",
+          "obj.exp.lipid.limit.smoked-meat",
+          "obj.lipid.limit.sausage",
+          "obj.exp.lipid.limit.ham-corned-beef",
+          "obj.exp.lipid.limit.full-fat-cream",
+          "obj.exp.lipid.limit.mayonnaise",
+          "obj.exp.lipid.limit.pastries",
+          "obj.exp.lipid.limit.donuts",
+          "obj.exp.lipid.limit.ice-cream",
+          "obj.exp.lipid.avoid.trans-fat-snack"
+        ],
+        "disclaimers": [
+          "disclaimer.nutrition.general"
+        ]
+      }
+    }
+  }
+]

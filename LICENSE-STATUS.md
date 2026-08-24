@@ -2,7 +2,7 @@
 
 ## Included in the MIT grant
 
-- original Dart implementation and tests;
+- original Dart and JavaScript implementations and tests;
 - original repository documentation;
 - original recommendation metadata and bilingual image descriptions;
 - the 103 project-generated recommendation WebP assets, to the extent rights are held and the output is copyrightable.

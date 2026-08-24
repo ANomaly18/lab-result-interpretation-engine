@@ -1,6 +1,6 @@
 name: lhp_interpretation_engine
 description: Deterministic Lab Health Pocket interpretation and recommendation engine.
-version: 0.1.0
+version: 0.2.0
 publish_to: none
 
 environment:
